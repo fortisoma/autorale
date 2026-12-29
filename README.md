@@ -44,6 +44,7 @@ The first increment establishes the flagship homepage using static HTML, CSS and
 ## Status
 
 - Brand and initial seven-page scope: approved direction.
-- Main website foundation: in progress.
-- Landing pages beyond the flagship: planned, not yet implemented.
+- Main website foundation: implemented on the engineering branch; review and browser verification remain outstanding.
+- Revenue Transformation landing page: implemented on the engineering branch; review and browser verification remain outstanding.
+- Remaining specialist landing pages and diagnostic: planned, not yet implemented.
 - Production deployment: not authorised by this repository bootstrap.
