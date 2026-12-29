@@ -47,5 +47,6 @@ The first increment establishes the flagship homepage using static HTML, CSS and
 - Main website foundation: implemented on the engineering branch; review and browser verification remain outstanding.
 - Revenue Transformation landing page: implemented on the engineering branch; review and browser verification remain outstanding.
 - Operational Transformation landing page: implemented on the engineering branch; review and browser verification remain outstanding.
-- Remaining specialist landing pages and diagnostic: planned, not yet implemented.
+- Business Transformation Diagnostic landing page: implemented on the engineering branch; review and browser verification remain outstanding.
+- Customer Experience, Business Intelligence and AI & Autonomous Systems pages: planned, not yet implemented.
 - Production deployment: not authorised by this repository bootstrap.
