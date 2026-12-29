@@ -166,3 +166,10 @@ h2{font-size:clamp(38px,5vw,65px);line-height:1.09;letter-spacing:-.07em;font-we
 .card-link span{color:#5f695f}
 .card-link:hover{color:#5f695f}
 .card-link:focus-visible{outline:3px solid var(--lime-dark);outline-offset:4px}
+
+.diagnostic-promo{padding-top:0;padding-bottom:120px}
+.diagnostic-promo-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding:45px 0 48px;border-bottom:1px solid var(--line)}
+.diagnostic-promo-inner h2{font-size:clamp(38px,4.7vw,60px)}
+.diagnostic-promo-inner>div:last-child{align-self:end}
+.diagnostic-promo-inner>div:last-child>p{max-width:400px;font-size:13px;line-height:1.9;color:#626d63}
+@media(max-width:760px){.diagnostic-promo{padding-bottom:85px}.diagnostic-promo-inner{grid-template-columns:1fr;gap:22px;padding-top:35px}}
